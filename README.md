@@ -82,11 +82,12 @@ Everything profiled for APOLLO Insurance is published on APIs.io rather than in 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Apollo Insurance Covertrack Webhooks](https://apis.io/asyncapis/apollo-insurance/apollo-insurance-covertrack-webhooks/)
+- [Apollo Insurance Webhooks](https://apis.io/asyncapis/apollo-insurance/apollo-insurance-webhooks/)
 
 #### MCP servers (1)
 
