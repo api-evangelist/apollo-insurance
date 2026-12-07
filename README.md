@@ -98,7 +98,25 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Apollo Insurance Agentic Access](https://apis.io/agentic-access/apollo-insurance/apollo-insurance-agentic-access/)
+- [APOLLO Insurance Agentic Access](https://apis.io/agentic-access/apollo-insurance/apollo-insurance-agentic-access/)
+
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [ComplianceStatus](https://apis.io/schemas/apollo-insurance/apollo-insurance-compliance-status/)
+- [EmbeddedOptions](https://apis.io/schemas/apollo-insurance/apollo-insurance-embedded-options/)
+- [ExternalId](https://apis.io/schemas/apollo-insurance/apollo-insurance-external-id/)
+- [LeadSource](https://apis.io/schemas/apollo-insurance/apollo-insurance-lead-source/)
+- [PaymentPeriod](https://apis.io/schemas/apollo-insurance/apollo-insurance-payment-period/)
+- [TenantInsuranceQuestions](https://apis.io/schemas/apollo-insurance/apollo-insurance-tenant-insurance-questions/)
+- [TenantInsuranceQuoteQuestions](https://apis.io/schemas/apollo-insurance/apollo-insurance-tenant-insurance-quote-questions/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Apollo Insurance Context](https://apis.io/jsonld/apollo-insurance/apollo-insurance-context/)
 
 #### Collections (3)
 
@@ -112,17 +130,23 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Apollo Insurance Affiliates Legacy Overlay](https://apis.io/overlays/apollo-insurance/apollo-insurance-affiliates-legacy-overlay/)
-- [Apollo Insurance Affiliates Overlay](https://apis.io/overlays/apollo-insurance/apollo-insurance-affiliates-overlay/)
-- [Apollo Insurance Covertrack Overlay](https://apis.io/overlays/apollo-insurance/apollo-insurance-covertrack-overlay/)
+- [APOLLO Insurance Affiliates Legacy Overlay](https://apis.io/overlays/apollo-insurance/apollo-insurance-affiliates-legacy-overlay/)
+- [APOLLO Insurance Affiliates Overlay](https://apis.io/overlays/apollo-insurance/apollo-insurance-affiliates-overlay/)
+- [APOLLO Insurance Covertrack Overlay](https://apis.io/overlays/apollo-insurance/apollo-insurance-covertrack-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [APOLLO Insurance API Rules](https://apis.io/rules/apollo-insurance/apollo-insurance-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apollo Insurance Authentication](https://apis.io/security/apollo-insurance/apollo-insurance-authentication/)
-- [Apollo Insurance Domain Security](https://apis.io/security/apollo-insurance/apollo-insurance-domain-security/)
-- [Apollo Insurance Trust Center](https://apis.io/security/apollo-insurance/apollo-insurance-trust-center/)
+- [APOLLO Insurance Authentication](https://apis.io/security/apollo-insurance/apollo-insurance-authentication/)
+- [APOLLO Insurance Domain Security](https://apis.io/security/apollo-insurance/apollo-insurance-domain-security/)
+- [APOLLO Insurance Trust Center](https://apis.io/security/apollo-insurance/apollo-insurance-trust-center/)
 
 ## Where to find this API
 
